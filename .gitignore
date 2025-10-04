@@ -1,0 +1,54 @@
+# -----------------------------------------------------------------------------
+# Vivado Project .gitignore
+# -----------------------------------------------------------------------------
+
+# Vivado project files and generated outputs
+*.jou
+*.log
+*.str
+*.xpr
+*.xpr.lock
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.srcs/
+*.data/
+*.xdc~ 
+*.dcp
+*.wdb
+*.xsa
+*.xpe
+
+# Vivado database / auto-generated
+*.gen/
+*.Xil/
+*.hwdef
+*.rpt
+*.pb
+*.csv
+*.xml
+*.html
+*.syr
+*.bxml
+*.ltx
+
+# Simulation outputs
+*.vcd
+*.wcfg
+*.svf
+*.saif
+*.vvp
+*.fsdb
+*.ucdb
+*.wlf
+*.log
+
+# Temp / backup files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+*.swp
